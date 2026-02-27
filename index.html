@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DENETH GAMING - The Ultimate Gaming Experience</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: 'Rajdhani', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .neon-btn { font-family: 'Orbitron', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#090a0f] text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-gamepad text-3xl text-[#00f3ff] drop-shadow-[0_0_10px_rgba(0,243,255,0.8)]"></i>
+                    <span class="font-bold text-2xl tracking-wider text-gradient uppercase">Deneth Gaming</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-[#00f3ff] hover:text-white px-3 py-2 rounded-md text-lg font-medium transition-colors drop-shadow-[0_0_8px_rgba(0,243,255,0.5)]">Home</a>
+                        <a href="games.html" class="text-gray-300 hover:text-[#00f3ff] px-3 py-2 rounded-md text-lg font-medium transition-colors">Latest Games</a>
+                        <a href="store.html" class="text-gray-300 hover:text-[#d900ff] px-3 py-2 rounded-md text-lg font-medium transition-colors">Merch Store</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" id="menu-btn" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="hidden md:hidden glass-nav" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="index.html" class="text-[#00f3ff] block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="games.html" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Latest Games</a>
+                <a href="store.html" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Merch Store</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative bg-black pt-20 h-screen flex items-center justify-center overflow-hidden hero-bg">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#090a0f]/50 to-[#090a0f] z-0"></div>
+        
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-4 drop-shadow-2xl">
+                <span class="block text-white mb-2">WELCOME TO</span>
+                <span class="block text-gradient text-6xl md:text-8xl py-2">DENETH GAMING</span>
+            </h1>
+            <p class="mt-6 text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto font-medium mb-10 drop-shadow-md">
+                Your ultimate destination for the latest game reviews, epic walkthroughs, and premium gaming merchandise.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-6 mt-8">
+                <a href="games.html" class="neon-btn">
+                    <i class="fa-solid fa-rocket mr-2"></i> Explore Games
+                </a>
+                <a href="store.html" class="neon-btn neon-btn-purple">
+                    <i class="fa-solid fa-cart-shopping mr-2"></i> Shop Merch
+                </a>
+            </div>
+        </div>
+        
+        <!-- Decorative elements -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce flex flex-col items-center">
+            <span class="text-sm uppercase tracking-widest text-[#00f3ff] mb-2 font-bold">Scroll Down</span>
+            <i class="fa-solid fa-chevron-down text-[#00f3ff]"></i>
+        </div>
+    </div>
+
+    <!-- Featured Section -->
+    <div class="py-24 bg-[#090a0f] relative overflow-hidden">
+        <!-- Background glows -->
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-[#00f3ff] rounded-full mix-blend-screen filter blur-[150px] opacity-20"></div>
+        <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-[#d900ff] rounded-full mix-blend-screen filter blur-[150px] opacity-20"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold uppercase tracking-wider mb-4">Why Choose <span class="text-gradient">Us</span></h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-[#00f3ff] to-[#d900ff] mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="glass-card p-8 text-center group">
+                    <div class="w-20 h-20 mx-auto bg-gray-900 rounded-full flex items-center justify-center border-2 border-[#00f3ff] mb-6 shadow-[0_0_15px_rgba(0,243,255,0.3)] transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_0_30px_rgba(0,243,255,0.6)]">
+                        <i class="fa-solid fa-newspaper text-3xl text-[#00f3ff]"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">Latest News</h3>
+                    <p class="text-gray-400 text-lg">Stay updated with the absolute latest releases, patches, and gaming industry news.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass-card p-8 text-center group">
+                    <div class="w-20 h-20 mx-auto bg-gray-900 rounded-full flex items-center justify-center border-2 border-[#d900ff] mb-6 shadow-[0_0_15px_rgba(217,0,255,0.3)] transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_0_30px_rgba(217,0,255,0.6)]">
+                        <i class="fa-solid fa-tshirt text-3xl text-[#d900ff]"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">Premium Merch</h3>
+                    <p class="text-gray-400 text-lg">High-quality t-shirts featuring exclusive, sick gaming character prints and outrun designs.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass-card p-8 text-center group">
+                    <div class="w-20 h-20 mx-auto bg-gray-900 rounded-full flex items-center justify-center border-2 border-[#00f3ff] mb-6 shadow-[0_0_15px_rgba(0,243,255,0.3)] transition-all duration-300 group-hover:scale-110 group-hover:shadow-[0_0_30px_rgba(0,243,255,0.6)]">
+                        <i class="fa-solid fa-users text-3xl text-[#00f3ff]"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">Awesome Community</h3>
+                    <p class="text-gray-400 text-lg">Join thousands of hardcore gamers. Share tips, tricks, and flex your new merch.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#050508] border-t border-gray-800 pt-16 pb-8 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-gamepad text-2xl text-[#00f3ff]"></i>
+                        <span class="font-bold text-xl tracking-wider text-gradient uppercase">Deneth Gaming</span>
+                    </div>
+                    <p class="text-gray-400 text-lg max-w-md">
+                        The ultimate nexus for gamers in Sri Lanka and worldwide. Level up your wardrobe and your knowledge.
+                    </p>
+                    <div class="flex space-x-4 mt-6">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-[#00f3ff] hover:text-black transition-all duration-300">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-[#d900ff] hover:text-white transition-all duration-300">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-[#ff0000] hover:text-white transition-all duration-300">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-[#5865F2] hover:text-white transition-all duration-300">
+                            <i class="fa-brands fa-discord"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-6 uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-[#00f3ff] transition-colors flex items-center"><i class="fa-solid fa-angle-right text-xs mr-2"></i> Home</a></li>
+                        <li><a href="games.html" class="text-gray-400 hover:text-[#00f3ff] transition-colors flex items-center"><i class="fa-solid fa-angle-right text-xs mr-2"></i> Latest Games</a></li>
+                        <li><a href="store.html" class="text-gray-400 hover:text-[#00f3ff] transition-colors flex items-center"><i class="fa-solid fa-angle-right text-xs mr-2"></i> Merch Store</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-[#00f3ff] transition-colors flex items-center"><i class="fa-solid fa-angle-right text-xs mr-2"></i> About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-6 uppercase tracking-wider">Contact</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start"><i class="fa-solid fa-location-dot mt-1 mr-3 text-[#d900ff]"></i> Sri Lanka</li>
+                        <li class="flex items-center"><i class="fa-solid fa-envelope mr-3 text-[#d900ff]"></i> info@denethgaming.com</li>
+                        <li class="flex items-center"><i class="fa-solid fa-phone mr-3 text-[#d900ff]"></i> +94 77 123 4567</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm">
+                    &copy; 2026 Deneth Gaming. All rights reserved.
+                </p>
+                <div class="flex space-x-6 mt-4 md:mt-0 text-sm text-gray-500">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

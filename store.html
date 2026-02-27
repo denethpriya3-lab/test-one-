@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merch Store - DENETH GAMING</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Rajdhani', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .neon-btn {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .store-header {
+            background-color: #050508;
+            background-image: radial-gradient(circle at right 20%, rgba(217, 0, 255, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at left 80%, rgba(0, 243, 255, 0.15) 0%, transparent 40%);
+        }
+
+        .product-card {
+            background: linear-gradient(145deg, rgba(20, 20, 30, 0.8), rgba(10, 10, 15, 0.9));
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .price-tag {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+        }
+    </style>
+</head>
+
+<body class="bg-[#090a0f] text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer"
+                    onclick="window.location.href='index.html'">
+                    <i
+                        class="fa-solid fa-gamepad text-3xl text-[#00f3ff] drop-shadow-[0_0_10px_rgba(0,243,255,0.8)]"></i>
+                    <span class="font-bold text-2xl tracking-wider text-gradient uppercase">Deneth Gaming</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-[#00f3ff] px-3 py-2 rounded-md text-lg font-medium transition-colors">Home</a>
+                        <a href="games.html"
+                            class="text-gray-300 hover:text-[#00f3ff] px-3 py-2 rounded-md text-lg font-medium transition-colors">Latest
+                            Games</a>
+                        <a href="store.html"
+                            class="text-[#d900ff] hover:text-white px-3 py-2 rounded-md text-lg font-medium transition-colors drop-shadow-[0_0_8px_rgba(217,0,255,0.5)]">Merch
+                            Store</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex items-center gap-4">
+                    <div class="hidden md:flex text-gray-300 hover:text-white cursor-pointer relative">
+                        <i class="fa-solid fa-cart-shopping text-xl"></i>
+                        <span
+                            class="absolute -top-2 -right-2 bg-[#d900ff] text-white text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </div>
+                    <button type="button" id="menu-btn"
+                        class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="hidden md:hidden glass-nav" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="index.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="games.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Latest
+                    Games</a>
+                <a href="store.html" class="text-[#d900ff] block px-3 py-2 rounded-md text-base font-medium">Merch
+                    Store</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Store Header -->
+    <div class="store-header pt-32 pb-16 text-center border-b border-[rgba(217,0,255,0.2)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-5xl md:text-7xl font-extrabold uppercase tracking-widest mb-4">
+                <span class="text-gradient-purple">Exclusive</span> Merch
+            </h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8">Level up your real-life avatar with our premium
+                gaming apparel.</p>
+
+            <div class="flex flex-wrap justify-center gap-4">
+                <button
+                    class="px-6 py-2 rounded-full border border-[#d900ff] text-[#d900ff] hover:bg-[#d900ff] hover:text-white transition-all font-bold uppercase text-sm tracking-wider shadow-[0_0_10px_rgba(217,0,255,0.3)]">All</button>
+                <button
+                    class="px-6 py-2 rounded-full border border-gray-700 text-gray-400 hover:border-[#00f3ff] hover:text-[#00f3ff] transition-all font-bold uppercase text-sm tracking-wider">T-Shirts</button>
+                <button
+                    class="px-6 py-2 rounded-full border border-gray-700 text-gray-400 hover:border-[#00f3ff] hover:text-[#00f3ff] transition-all font-bold uppercase text-sm tracking-wider">Hoodies</button>
+                <button
+                    class="px-6 py-2 rounded-full border border-gray-700 text-gray-400 hover:border-[#00f3ff] hover:text-[#00f3ff] transition-all font-bold uppercase text-sm tracking-wider">Accessories</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <div class="py-16 bg-[#090a0f]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+                <!-- Product 1 -->
+                <div class="glass-card product-card group">
+                    <div
+                        class="relative bg-gray-900 rounded-t-xl overflow-hidden aspect-[4/5] p-6 flex flex-col justify-center items-center">
+                        <img src="images/tshirt_1.png" alt="Cyber Ninja T-Shirt"
+                            class="w-full h-auto object-contain drop-shadow-2xl img-zoom z-10">
+                        <!-- Decorative glow -->
+                        <div
+                            class="absolute w-32 h-32 bg-[#00f3ff] rounded-full filter blur-[60px] opacity-20 group-hover:opacity-40 transition-opacity">
+                        </div>
+                        <span
+                            class="absolute top-4 left-4 bg-[#d900ff] text-white text-xs font-bold px-2 py-1 rounded uppercase tracking-wider z-20">Best
+                            Seller</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-white leading-tight">Cyber Ninja<br><span
+                                    class="text-sm font-normal text-gray-400">Premium Black T-Shirt</span></h3>
+                            <span class="price-tag text-[#00f3ff] text-xl">LKR 4,500</span>
+                        </div>
+
+                        <div class="mt-4 mb-6">
+                            <p class="text-xs text-gray-500 uppercase tracking-wide mb-2">Select Size</p>
+                            <div class="flex gap-2">
+                                <button
+                                    class="w-8 h-8 rounded border border-gray-600 text-sm hover:border-[#00f3ff] hover:text-[#00f3ff] transition">S</button>
+                                <button
+                                    class="w-8 h-8 rounded border border-[#00f3ff] bg-[rgba(0,243,255,0.1)] text-[#00f3ff] text-sm font-bold transition">M</button>
+                                <button
+                                    class="w-8 h-8 rounded border border-gray-600 text-sm hover:border-[#00f3ff] hover:text-[#00f3ff] transition">L</button>
+                                <button
+                                    class="w-8 h-8 rounded border border-gray-600 text-sm hover:border-[#00f3ff] hover:text-[#00f3ff] transition">XL</button>
+                            </div>
+                        </div>
+
+                        <button class="w-full neon-btn neon-btn-purple text-sm py-3 add-to-cart-btn">
+                            <i class="fa-solid fa-cart-plus mr-2"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="glass-card product-card group">
+                    <div
+                        class="relative bg-gray-200 rounded-t-xl overflow-hidden aspect-[4/5] p-6 flex flex-col justify-center items-center">
+                        <img src="images/tshirt_2.png" alt="Outrun Driver T-Shirt"
+                            class="w-full h-auto object-contain drop-shadow-2xl img-zoom z-10">
+                        <!-- Decorative glow -->
+                        <div
+                            class="absolute w-32 h-32 bg-[#ff007f] rounded-full filter blur-[60px] opacity-10 group-hover:opacity-30 transition-opacity">
+                        </div>
+                        <span
+                            class="absolute top-4 left-4 bg-[#00f3ff] text-black text-xs font-bold px-2 py-1 rounded uppercase tracking-wider z-20">New</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-white leading-tight">Retro Outrun<br><span
+                                    class="text-sm font-normal text-gray-400">Premium White T-Shirt</span></h3>
+                            <span class="price-tag text-[#00f3ff] text-xl">LKR 4,500</span>
+                        </div>
+
+                        <div class="mt-4 mb-6">
+                            <p class="text-xs text-gray-500 uppercase tracking-wide mb-2">Select Size</p>
+                            <div class="flex gap-2">
+                                <button
+                                    class="w-8 h-8 rounded border border-gray-600 text-sm hover:border-[#00f3ff] hover:text-[#00f3ff] transition">S</button>
+                                <button
+                                    class="w-8 h-8 rounded border border-gray-600 text-sm hover:border-[#00f3ff] hover:text-[#00f3ff] transition">M</button>
+                                <button
+                                    class="w-8 h-8 rounded border border-[#00f3ff] bg-[rgba(0,243,255,0.1)] text-[#00f3ff] text-sm font-bold transition">L</button>
+                                <button
+                                    class="w-8 h-8 rounded border border-gray-600 text-sm hover:border-[#00f3ff] hover:text-[#00f3ff] transition">XL</button>
+                            </div>
+                        </div>
+
+                        <button class="w-full neon-btn neon-btn-purple text-sm py-3 add-to-cart-btn">
+                            <i class="fa-solid fa-cart-plus mr-2"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 Placeholder -->
+                <div class="glass-card product-card group">
+                    <div
+                        class="relative bg-gray-900 rounded-t-xl overflow-hidden aspect-[4/5] p-6 flex flex-col justify-center items-center border border-dashed border-gray-700">
+                        <i class="fa-solid fa-shirt text-6xl text-gray-700 mb-4 z-10"></i>
+                        <span class="text-gray-500 uppercase tracking-widest font-bold z-10">Coming Soon</span>
+                        <!-- Decorative glow -->
+                        <div class="absolute w-32 h-32 bg-gray-500 rounded-full filter blur-[60px] opacity-10"></div>
+                    </div>
+                    <div class="p-6 opacity-50 pointer-events-none">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-white leading-tight">Dark Fantasy<br><span
+                                    class="text-sm font-normal text-gray-400">Premium Black Hoodie</span></h3>
+                            <span class="price-tag text-gray-400 text-xl">LKR 7,500</span>
+                        </div>
+
+                        <div class="mt-4 mb-6">
+                            <p class="text-xs text-gray-500 uppercase tracking-wide mb-2">Select Size</p>
+                            <div class="flex gap-2">
+                                <button class="w-8 h-8 rounded border border-gray-600 text-sm">S</button>
+                                <button class="w-8 h-8 rounded border border-gray-600 text-sm">M</button>
+                                <button class="w-8 h-8 rounded border border-gray-600 text-sm">L</button>
+                            </div>
+                        </div>
+
+                        <button
+                            class="w-full bg-gray-800 text-gray-500 font-bold font-['Orbitron'] uppercase text-sm py-3 rounded cursor-not-allowed">
+                            Unavailable
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 Placeholder -->
+                <div class="glass-card product-card group">
+                    <div
+                        class="relative bg-gray-900 rounded-t-xl overflow-hidden aspect-[4/5] p-6 flex flex-col justify-center items-center border border-dashed border-gray-700">
+                        <i class="fa-solid fa-mug-hot text-6xl text-gray-700 mb-4 z-10"></i>
+                        <span class="text-gray-500 uppercase tracking-widest font-bold z-10">Coming Soon</span>
+                        <div class="absolute w-32 h-32 bg-gray-500 rounded-full filter blur-[60px] opacity-10"></div>
+                    </div>
+                    <div class="p-6 opacity-50 pointer-events-none">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-bold text-white leading-tight">Glitch Mug<br><span
+                                    class="text-sm font-normal text-gray-400">Ceramic Gaming Mug</span></h3>
+                            <span class="price-tag text-gray-400 text-xl">LKR 1,500</span>
+                        </div>
+
+                        <div class="mt-4 mb-6 pt-4 border-t border-gray-800 text-sm text-gray-400">
+                            Color-changing ceramic mug. Reveals design when hot.
+                        </div>
+
+                        <button
+                            class="w-full bg-gray-800 text-gray-500 font-bold font-['Orbitron'] uppercase text-sm py-3 rounded cursor-not-allowed">
+                            Unavailable
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Features Banner -->
+    <div class="border-y border-gray-800 bg-[#07080c] py-8 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-between items-center gap-6 text-center md:text-left">
+                <div class="flex items-center gap-4 flex-1 justify-center md:justify-start">
+                    <i class="fa-solid fa-truck-fast text-2xl text-[#00f3ff]"></i>
+                    <div>
+                        <h4 class="font-bold uppercase tracking-wide">Fast Delivery</h4>
+                        <p class="text-xs text-gray-400">Island-wide quick shipping</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 flex-1 justify-center">
+                    <i class="fa-solid fa-shield-halved text-2xl text-[#d900ff]"></i>
+                    <div>
+                        <h4 class="font-bold uppercase tracking-wide">Premium Quality</h4>
+                        <p class="text-xs text-gray-400">100% Cotton & High-end prints</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4 flex-1 justify-center md:justify-end">
+                    <i class="fa-solid fa-headset text-2xl text-[#00f3ff]"></i>
+                    <div>
+                        <h4 class="font-bold uppercase tracking-wide">24/7 Support</h4>
+                        <p class="text-xs text-gray-400">Gamer-to-gamer service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#050508] pt-12 pb-8 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col items-center">
+                <div class="flex items-center gap-2 mb-6">
+                    <i class="fa-solid fa-gamepad text-2xl text-[#00f3ff]"></i>
+                    <span class="font-bold text-xl tracking-wider text-gradient uppercase">Deneth Gaming</span>
+                </div>
+                <p class="text-gray-500 text-sm mb-6 max-w-md text-center">
+                    Equipping gamers with the best merch since 2026.
+                </p>
+                <div class="flex space-x-6 mb-8">
+                    <!-- payment methods icons -->
+                    <i class="fa-brands fa-cc-visa text-3xl text-gray-600"></i>
+                    <i class="fa-brands fa-cc-mastercard text-3xl text-gray-600"></i>
+                    <i class="fa-brands fa-cc-paypal text-3xl text-gray-600"></i>
+                </div>
+                <p class="text-gray-600 text-xs text-center border-t border-gray-800 w-full pt-8">
+                    &copy; 2026 Deneth Gaming Store. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

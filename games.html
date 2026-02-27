@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest Games - DENETH GAMING</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Rajdhani', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .neon-btn {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .page-header {
+            background-image: linear-gradient(rgba(9, 10, 15, 0.8), rgba(9, 10, 15, 0.9)), url('images/game_1.png');
+            background-size: cover;
+            background-position: center 20%;
+        }
+
+        .game-badge {
+            background: rgba(0, 243, 255, 0.1);
+            border: 1px solid #00f3ff;
+            color: #00f3ff;
+        }
+
+        .rating-badge {
+            background: rgba(217, 0, 255, 0.1);
+            border: 1px solid #d900ff;
+            color: #d900ff;
+        }
+    </style>
+</head>
+
+<body class="bg-[#090a0f] text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer"
+                    onclick="window.location.href='index.html'">
+                    <i
+                        class="fa-solid fa-gamepad text-3xl text-[#00f3ff] drop-shadow-[0_0_10px_rgba(0,243,255,0.8)]"></i>
+                    <span class="font-bold text-2xl tracking-wider text-gradient uppercase">Deneth Gaming</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-300 hover:text-[#00f3ff] px-3 py-2 rounded-md text-lg font-medium transition-colors">Home</a>
+                        <a href="games.html"
+                            class="text-[#00f3ff] hover:text-white px-3 py-2 rounded-md text-lg font-medium transition-colors drop-shadow-[0_0_8px_rgba(0,243,255,0.5)]">Latest
+                            Games</a>
+                        <a href="store.html"
+                            class="text-gray-300 hover:text-[#d900ff] px-3 py-2 rounded-md text-lg font-medium transition-colors">Merch
+                            Store</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" id="menu-btn"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="hidden md:hidden glass-nav" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="index.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="games.html" class="text-[#00f3ff] block px-3 py-2 rounded-md text-base font-medium">Latest
+                    Games</a>
+                <a href="store.html"
+                    class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Merch
+                    Store</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header pt-32 pb-20 text-center relative border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <h1 class="text-5xl md:text-6xl font-extrabold uppercase tracking-widest mb-4">
+                <span class="text-gradient">Latest</span> Releases
+            </h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">Discover the newest titles, epic reviews, and exclusive
+                insights.</p>
+        </div>
+    </div>
+
+    <!-- Games Matrix -->
+    <div class="py-16 bg-[#090a0f] relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Filters & Search -->
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12 gap-4">
+                <div class="flex gap-2 overflow-x-auto w-full md:w-auto pb-2 md:pb-0">
+                    <button
+                        class="px-4 py-2 bg-[#00f3ff] text-black font-bold uppercase tracking-wider rounded text-sm min-w-max">All</button>
+                    <button
+                        class="px-4 py-2 bg-gray-900 border border-gray-700 text-white font-bold uppercase tracking-wider rounded text-sm hover:border-[#00f3ff] transition-colors min-w-max">RPG</button>
+                    <button
+                        class="px-4 py-2 bg-gray-900 border border-gray-700 text-white font-bold uppercase tracking-wider rounded text-sm hover:border-[#00f3ff] transition-colors min-w-max">Action</button>
+                    <button
+                        class="px-4 py-2 bg-gray-900 border border-gray-700 text-white font-bold uppercase tracking-wider rounded text-sm hover:border-[#00f3ff] transition-colors min-w-max">FPS</button>
+                </div>
+                <div class="relative w-full md:w-64">
+                    <input type="text" placeholder="Search games..."
+                        class="w-full bg-gray-900 border border-gray-700 rounded py-2 px-4 pl-10 text-white focus:outline-none focus:border-[#00f3ff] focus:ring-1 focus:ring-[#00f3ff]">
+                    <i class="fa-solid fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                </div>
+            </div>
+
+            <!-- Games Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Game Card 1 -->
+                <div class="glass-card group flex flex-col h-full">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="images/game_1.png" alt="Epic RPG Game" class="w-full h-full object-cover img-zoom">
+                        <div
+                            class="absolute top-4 right-4 rating-badge px-3 py-1 rounded font-bold text-lg backdrop-blur-md">
+                            <i class="fa-solid fa-star text-sm mr-1"></i>9.5
+                        </div>
+                        <div class="absolute bottom-4 left-4 flex gap-2">
+                            <span
+                                class="game-badge px-2 py-1 text-xs font-bold uppercase rounded backdrop-blur-md">RPG</span>
+                            <span
+                                class="game-badge px-2 py-1 text-xs font-bold uppercase rounded backdrop-blur-md">Action</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-[#00f3ff] transition-colors">
+                            Dragon's Wrath: Ascendance</h3>
+                        <p class="text-gray-400 mb-4 text-sm flex-grow">A dark fantasy action RPG where you confront
+                            massive beasts and uncover ancient secrets. The combat system is phenomenal.</p>
+                        <div class="flex justify-between items-center mt-auto pt-4 border-t border-gray-800">
+                            <span class="text-gray-500 text-sm"><i class="fa-regular fa-calendar mr-1"></i> Feb
+                                2026</span>
+                            <a href="#"
+                                class="text-[#00f3ff] font-bold text-sm uppercase hover:text-white transition-colors flex items-center group-hover:underline">Read
+                                Review <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 2 (Placeholder using same image for demo) -->
+                <div class="glass-card group flex flex-col h-full">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="images/hero_bg.png" alt="Cyberpunk Game" class="w-full h-full object-cover img-zoom">
+                        <div
+                            class="absolute top-4 right-4 rating-badge px-3 py-1 rounded font-bold text-lg backdrop-blur-md">
+                            <i class="fa-solid fa-star text-sm mr-1"></i>9.2
+                        </div>
+                        <div class="absolute bottom-4 left-4 flex gap-2">
+                            <span
+                                class="game-badge px-2 py-1 text-xs font-bold uppercase rounded backdrop-blur-md">Sci-Fi</span>
+                            <span
+                                class="game-badge px-2 py-1 text-xs font-bold uppercase rounded backdrop-blur-md">FPS</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-[#00f3ff] transition-colors">Neon
+                            Genesis: Protocol</h3>
+                        <p class="text-gray-400 mb-4 text-sm flex-grow">Immersive cyberpunk shooter with deep
+                            customization and a gripping narrative set in a neon-drenched metropolis.</p>
+                        <div class="flex justify-between items-center mt-auto pt-4 border-t border-gray-800">
+                            <span class="text-gray-500 text-sm"><i class="fa-regular fa-calendar mr-1"></i> Jan
+                                2026</span>
+                            <a href="#"
+                                class="text-[#00f3ff] font-bold text-sm uppercase hover:text-white transition-colors flex items-center group-hover:underline">Read
+                                Review <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 3 -->
+                <div class="glass-card group flex flex-col h-full">
+                    <div class="relative overflow-hidden aspect-video">
+                        <div
+                            class="w-full h-full bg-gradient-to-br from-purple-900 to-black flex items-center justify-center img-zoom">
+                            <i class="fa-solid fa-ghost text-6xl text-purple-500 opacity-50"></i>
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 rating-badge px-3 py-1 rounded font-bold text-lg backdrop-blur-md">
+                            <i class="fa-solid fa-star text-sm mr-1"></i>8.8
+                        </div>
+                        <div class="absolute bottom-4 left-4 flex gap-2">
+                            <span
+                                class="game-badge px-2 py-1 text-xs font-bold uppercase rounded backdrop-blur-md">Horror</span>
+                            <span
+                                class="game-badge px-2 py-1 text-xs font-bold uppercase rounded backdrop-blur-md">Survival</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-[#00f3ff] transition-colors">
+                            Echoes of the Void</h3>
+                        <p class="text-gray-400 mb-4 text-sm flex-grow">Terrifying psychological thriller set on an
+                            abandoned space station. Resource management is key to survival.</p>
+                        <div class="flex justify-between items-center mt-auto pt-4 border-t border-gray-800">
+                            <span class="text-gray-500 text-sm"><i class="fa-regular fa-calendar mr-1"></i> Dec
+                                2025</span>
+                            <a href="#"
+                                class="text-[#00f3ff] font-bold text-sm uppercase hover:text-white transition-colors flex items-center group-hover:underline">Read
+                                Review <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 4 -->
+                <div class="glass-card group flex flex-col h-full">
+                    <div class="relative overflow-hidden aspect-video">
+                        <div
+                            class="w-full h-full bg-gradient-to-br from-blue-900 to-black flex items-center justify-center img-zoom">
+                            <i class="fa-solid fa-car-side text-6xl text-blue-500 opacity-50"></i>
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 rating-badge px-3 py-1 rounded font-bold text-lg backdrop-blur-md">
+                            <i class="fa-solid fa-star text-sm mr-1"></i>9.0
+                        </div>
+                        <div class="absolute bottom-4 left-4 flex gap-2">
+                            <span
+                                class="game-badge px-2 py-1 text-xs font-bold uppercase rounded backdrop-blur-md">Racing</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-[#00f3ff] transition-colors">
+                            HyperDrive 2077</h3>
+                        <p class="text-gray-400 mb-4 text-sm flex-grow">High-speed anti-gravity racing with insane track
+                            designs and a pumping synthwave soundtrack.</p>
+                        <div class="flex justify-between items-center mt-auto pt-4 border-t border-gray-800">
+                            <span class="text-gray-500 text-sm"><i class="fa-regular fa-calendar mr-1"></i> Nov
+                                2025</span>
+                            <a href="#"
+                                class="text-[#00f3ff] font-bold text-sm uppercase hover:text-white transition-colors flex items-center group-hover:underline">Read
+                                Review <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center mt-16 pb-8">
+                <div class="flex space-x-2">
+                    <button
+                        class="w-10 h-10 rounded bg-gray-900 border border-gray-700 text-gray-400 hover:text-white hover:border-[#00f3ff] flex items-center justify-center transition-colors"><i
+                            class="fa-solid fa-angle-left"></i></button>
+                    <button
+                        class="w-10 h-10 rounded bg-[#00f3ff] text-black font-bold flex items-center justify-center">1</button>
+                    <button
+                        class="w-10 h-10 rounded bg-gray-900 border border-gray-700 text-gray-400 hover:text-white hover:border-[#00f3ff] flex items-center justify-center transition-colors">2</button>
+                    <button
+                        class="w-10 h-10 rounded bg-gray-900 border border-gray-700 text-gray-400 hover:text-white hover:border-[#00f3ff] flex items-center justify-center transition-colors">3</button>
+                    <button
+                        class="w-10 h-10 rounded bg-gray-900 border border-gray-700 text-gray-400 hover:text-white hover:border-[#00f3ff] flex items-center justify-center transition-colors"><i
+                            class="fa-solid fa-angle-right"></i></button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-[#050508] border-t border-gray-800 pt-16 pb-8 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center gap-2 mb-4 md:mb-0">
+                    <i class="fa-solid fa-gamepad text-xl text-[#00f3ff]"></i>
+                    <span class="font-bold tracking-wider text-gradient uppercase">Deneth Gaming</span>
+                </div>
+                <p class="text-gray-500 text-sm">
+                    &copy; 2026 Deneth Gaming. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
